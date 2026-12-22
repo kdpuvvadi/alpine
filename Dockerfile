@@ -1,4 +1,4 @@
-ARG IMAGE_TAG="${IMAGE_TAG:-3.24}"
+ARG IMAGE_TAG="${IMAGE_TAG:-3.25}"
 FROM alpine:${IMAGE_TAG} AS base
 
 # upgrade

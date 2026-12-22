@@ -10,15 +10,16 @@ These are docker images based off of official Alpine images on Docker Hub.
 
 | Tag    | GitHub Container registry (ghcr.io)   | Latest | Docker hub              |
 |--------|---------------------------------------|--------|-------------------------|
-| `3.24` | `ghcr.io/kdpuvvadi/alpine:3.24`       | &check;| `kdpuvvadi/alpine:3.24` |
+| `3.25` | `ghcr.io/kdpuvvadi/alpine:3.25`       | &check;| `kdpuvvadi/alpine:3.25` |
+| `3.24` | `ghcr.io/kdpuvvadi/alpine:3.24`       |        | `kdpuvvadi/alpine:3.24` |
 | `3.23` | `ghcr.io/kdpuvvadi/alpine:3.23`       |        | `kdpuvvadi/alpine:3.23` |
 | `3.22` | `ghcr.io/kdpuvvadi/alpine:3.22`       |        | `kdpuvvadi/alpine:3.22` |
-| `3.21` | `ghcr.io/kdpuvvadi/alpine:3.21`       |        | `kdpuvvadi/alpine:3.21` |
 
 ### End of Life
 
 | Tag    | GitHub Container registry (ghcr.io)   | Docker hub              |
 |--------|---------------------------------------|-------------------------|
+| `3.21` | `ghcr.io/kdpuvvadi/alpine:3.21`       | `kdpuvvadi/alpine:3.21` |
 | `3.20` | `ghcr.io/kdpuvvadi/alpine:3.20`       | `kdpuvvadi/alpine:3.20` |
 | `3.19` | `ghcr.io/kdpuvvadi/alpine:3.19`       | `kdpuvvadi/alpine:3.19` |
 | `3.18` | `ghcr.io/kdpuvvadi/alpine:3.18`       | `kdpuvvadi/alpine:3.18` |

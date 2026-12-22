@@ -17,7 +17,7 @@ jobs:
     strategy:
       max-parallel: 1
       matrix:
-        version: [3.21, 3.22, 3.23, 3.24, latest]
+        version: [3.22, 3.23, 3.24, 3.25, latest]
     steps:
       - name: Checkout repository
         uses: actions/checkout@v6
